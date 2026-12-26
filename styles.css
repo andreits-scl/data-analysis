@@ -16,3 +16,6 @@ body{background:var(--cream)}main{padding:0 16px;min-height:100dvh;display:flex;
 
 /* v0.5.3: marco de píxeles ortogonales, grosor medio */
 .exercise-content{font-weight:500;filter:none;background:#fffdf5;box-shadow:0 -4px 0 -1px #594477,0 4px 0 -1px #594477,-4px 0 0 -1px #594477,4px 0 0 -1px #594477; margin:14px 4px 4px;border:0;border-radius:0;isolation:auto}.exercise-content:before,.exercise-content:after{content:none}.exercise-content button{font-weight:500}
+
+/* v0.5.5: compensar el margen transparente inferior del paisaje */
+footer{background-position:center bottom calc(-4vw);background-position:center bottom clamp(-25px,-4vw,-12px)}
